@@ -1,0 +1,11 @@
+https://github.com/indic-dict/stardict-kannada/releases/download/current/champU-nuDi-gannaDi__2022-05-08_15-19-11Z__2MB.tar.gz  
+https://github.com/indic-dict/stardict-kannada/releases/download/current/haLe-gannaDa-pada-sampada__2022-01-22_15-16-18Z__1MB.tar.gz  
+https://github.com/indic-dict/stardict-kannada/releases/download/current/janapada-vastu-kosha__2022-01-22_15-16-18Z__0MB.tar.gz  
+https://github.com/indic-dict/stardict-kannada/releases/download/current/kumAravyAsa__2022-01-22_15-16-18Z__0MB.tar.gz  
+https://github.com/indic-dict/stardict-kannada/releases/download/current/maisUru-vishvakosha_1__2022-03-27_12-23-01Z__0MB.tar.gz  
+https://github.com/indic-dict/stardict-kannada/releases/download/current/maisUru-vishvakosha_2__2022-03-27_12-23-01Z__0MB.tar.gz  
+https://github.com/indic-dict/stardict-kannada/releases/download/current/maisUru-vishvakosha_3__2022-03-27_12-23-01Z__0MB.tar.gz  
+https://github.com/indic-dict/stardict-kannada/releases/download/current/maisUru-vishvakosha_4__2022-03-27_12-23-01Z__0MB.tar.gz  
+https://github.com/indic-dict/stardict-kannada/releases/download/current/pampana-nuDi-gaNi__2022-01-22_15-16-18Z__1MB.tar.gz  
+https://github.com/indic-dict/stardict-kannada/releases/download/current/sanxipta-kannaDa-nighaNTu-ka-sa-pa__2022-01-22_15-16-18Z__1MB.tar.gz  
+https://github.com/indic-dict/stardict-kannada/releases/download/current/shrIvatsa-nighaNTu__2023-05-18_05-32-18Z__0MB.tar.gz  
